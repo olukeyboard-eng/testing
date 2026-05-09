@@ -1,0 +1,11 @@
+ // server.js
+const express = require('express');
+const app = express();
+
+app.post('/api/posts', (req, res) => {
+  res.json({ message: "Your own post endpoint" });
+});
+
+app.listen(3000)
+
+
